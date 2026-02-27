@@ -1,0 +1,10 @@
+flask
+flask-cors
+gunicorn
+numpy
+pandas
+joblib
+xgboost
+lightgbm
+scikit-learn
+python-dotenv
